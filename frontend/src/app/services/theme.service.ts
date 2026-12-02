@@ -1,7 +1,7 @@
 import { Injectable, signal } from '@angular/core';
 
 export type Mode = 'light' | 'dark';
-export type Accent = 'indigo' | 'emerald' | 'rose' | 'amber' | 'sky';
+export type Accent = 'indigo' | 'emerald' | 'rose' | 'amber' | 'sky' | 'gray';
 
 export const ACCENTS: { id: Accent; label: string; color: string }[] = [
   { id: 'indigo', label: 'Indigo', color: '#6366f1' },
@@ -9,6 +9,7 @@ export const ACCENTS: { id: Accent; label: string; color: string }[] = [
   { id: 'rose', label: 'Rose', color: '#f43f5e' },
   { id: 'amber', label: 'Amber', color: '#f59e0b' },
   { id: 'sky', label: 'Sky', color: '#0ea5e9' },
+  { id: 'gray', label: 'Gray', color: '#6b7280' },
 ];
 
 function read(key: string): string | null {

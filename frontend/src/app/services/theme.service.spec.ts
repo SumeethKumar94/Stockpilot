@@ -27,4 +27,11 @@ describe('ThemeService', () => {
     expect(document.documentElement.getAttribute('data-accent')).toBe('emerald');
     expect(localStorage.getItem('sp-accent')).toBe('emerald');
   });
+
+  it('changes the accent colour to gray, updates the page and persists the choice', () => {
+    theme.setAccent('gray');
+    expect(document.documentElement.getAttribute('data-accent')).toBe('gray');
+    expect(localStorage.getItem('sp-accent')).toBe('gray');
+    expect(theme.accents.some((accent) => accent.id === 'gray')).toBeTrue();
+  });
 });
