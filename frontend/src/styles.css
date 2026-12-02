@@ -1,6 +1,6 @@
 /* ============================================================
    StockPilot global styles
-   Themes: [data-theme="light|dark"] x [data-accent="indigo|emerald|rose|amber|sky"]
+   Themes: [data-theme="light|dark"] x [data-accent="indigo|emerald|rose|amber|sky|gray"]
    ============================================================ */
 
 :root {
@@ -47,6 +47,7 @@
 [data-accent='rose'] { --accent: #f43f5e; --accent-2: #ec4899; }
 [data-accent='amber'] { --accent: #f59e0b; --accent-2: #f97316; }
 [data-accent='sky'] { --accent: #0ea5e9; --accent-2: #6366f1; }
+[data-accent='gray'] { --accent: #6b7280; --accent-2: #9ca3af; }
 
 *, *::before, *::after { box-sizing: border-box; }
 
